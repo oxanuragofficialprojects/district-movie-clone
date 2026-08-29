@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        padding-left: 60px;
+        padding-right: 60px;
+      }
+      .container {
+        height: 100%;
+        width: 100%;
+        display: grid;
+        gap: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+        grid-template-columns: repeat(6, 1fr);
+      }
+      @media (min-width: 50px) {
+        .container {
+          grid-template-columns: repeat(1, 1fr);
+        }
+      }
+      @media (min-width: 460px) {
+        .container {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (min-width: 680px) {
+        .container {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      @media (min-width: 880px) {
+        .container {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+      @media (min-width: 1150px) {
+        .container {
+          grid-template-columns: repeat(5, 1fr);
+        }
+      }
+      @media (min-width: 1260px) {
+        .container {
+          grid-template-columns: repeat(6, 1fr);
+        }
+      }
+      .box1 {
+        height: 330px;
+        width: 200px;
+        border: 0.2px solid black;
+        border-bottom-left-radius: 20px;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+      }
+      .text {
+        height: 50px;
+        align-items: center;
+        text-align: left;
+        align-content: center;
+        width: 200px;
+        font-weight: 800;
+        margin: 10px;
+      }
+      
+      /* 1. Fixed typo from .imag to .image and added border radius */
+      .image { 
+        overflow: hidden; 
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+      }
+
+      /* 2. Added transition here so it scales back down smoothly */
+      img {
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        transition: transform 0.5s ease-out; 
+        display: block;
+      }
+      
+      img:hover {
+        transform: scale(1.1);
+      }
+      
+      p {
+        font-weight: 100;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>This Week's Releases</h1>
+    <div class="container">
+      <div class="box1">
+        <div class="image">
+          <img src="https://cdn.district.in/movies-assets/images/cinema/17811549132914624-0667fb20-6dfc-11f1-9a9b-71d1ad62c0c2.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Welcome to the Jungle
+          <p>UA16+ | Hindi</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://cdn.district.in/movies-assets/images/cinema/Carry-On-Jatta-4-db650000-6fb1-11f1-970e-1f5f3e4ac910.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Carry On Jatta 4
+          <p>UA13+ | Punjabi</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://cdn.district.in/movies-assets/images/cinema/SUPERGRIL-a02c0ea0-6adb-11f1-ae1e-25cd3b6e754f-ef086f30-6beb-11f1-b1f6-7368625ce5ed.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Supergirl
+          <p>UA16+ | English and 1 more</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://cdn.district.in/movies-assets/images/cinema/Navya-Chakra-d187dde0-6328-11f1-8b63-d5ce18a80da7.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Navya Chakra
+          <p>A | Hindi</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://cdn.district.in/movies-assets/images/cinema/Ananthan-kaadu-poster-80c6b1a0-5f00-11f1-98c3-4f7283f481c9-7bb18120-6dfd-11f1-b293-f336dcd24675.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Uiyr
+          <p>UA16+ | Malayalam</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://b.zmtcdn.com/data/edition_assets/17821329376123909.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Bonie Beart: The Hidden Protector
+          <p>UA7+ | English</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://b.zmtcdn.com/data/edition_assets/17821256461086645.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Anathan Kaadu
+          <p>A | Malayalam</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://cdn.district.in/movies-assets/images/cinema/Uyir-b82b78b0-6f8b-11f1-aa9a-bf6d1d96ee68.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Con City
+          <p>UA13+ | Tamil</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://cdn.district.in/movies-assets/images/cinema/_Poster%20(2)-266739f0-6f1d-11f1-981b-33a67cde3326.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Tera Mera Nata
+          <p>U | Hindi</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://cdn.district.in/movies-assets/images/cinema/Navya-Chakra-d187dde0-6328-11f1-8b63-d5ce18a80da7.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Navya Chakra
+          <p>A | Hindi</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://b.zmtcdn.com/data/edition_assets/17821329376123909.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Bonie Beart: The Hidden Protector
+          <p>UA7+ | English</p>
+        </div>
+      </div>
+      <div class="box1">
+        <div class="image">
+          <img src="https://b.zmtcdn.com/data/edition_assets/17821256461086645.jpg" alt="Welcome" height="250px" width="200px" />
+        </div>
+        <div class="text">
+          Anathan Kaadu
+          <p>A | Malayalam</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
